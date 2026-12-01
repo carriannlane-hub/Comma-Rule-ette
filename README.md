@@ -1,34 +1,30 @@
-# Comma Rule-ette — Comma Practice Game
+# Comma Rule-ette
 
-An interactive training game for editors to practice comma placement rules.
+A comma practice game for the Editing and Proofreading course.
 
-## Features
+## How it plays
 
-- 🎡 Spinning roulette wheel with comma rule categories
-- ✏️ Click-to-place comma editing interface
-- ✅ Instant feedback with two attempts per sentence
-- 📚 Rule explanations after each question (including Gregg 124(b) citations)
-- 🏆 Printable quick guide reward at completion
-- ♿ WCAG 2.2 AA accessible
+1. Spin the wheel. It draws one of six comma rules at random.
+2. Fix the sentence: click between words to add a comma, or click a comma to remove it.
+3. You get two tries. Then the game shows the rule and the correct sentence.
+4. After 7 rounds, you get a score and a printable comma guide.
 
-## Rules Covered
+The rule and the sentence are drawn at random from a pool of 18 sentences, so each play is different.
 
-1. **Introductory Phrases** — Infinitive and participial phrases
-2. **Gregg 124(b)** — Short adverbial phrases (when, where, why)
-3. **Coordinating Conjunctions** — Joining two complete sentences
-4. **Compound Predicates** — One subject, two verbs (the trap!)
-5. **Conjunctive Adverbs** — Therefore, however, consequently
+## Rules on the wheel
 
-## Deployment
+1. Extra info: "which" (nonessential, use commas)
+2. Essential info: "that" (no commas)
+3. Introductory phrases (comma after the phrase)
+4. Two complete sentences (comma before and, but, or)
+5. One subject, two verbs (no comma)
+6. Short opening phrases (comma optional)
 
-This is a static HTML file. Deploy to any static hosting:
+## Files
 
-- **Vercel**: Connect this repo and deploy automatically
-- **Netlify**: Drag and drop the folder
-- **GitHub Pages**: Enable in repository settings
+- `index.html` is the whole game. Open it in a browser.
+- `index-original.html` is the earlier version, kept as a backup.
 
-## Credits
+## Editing the sentences
 
-Created for plain language training by Sentient Learning.
-
-Reference: Gregg Reference Manual, 11th Edition
+The sentences are in the `SENTENCES` list near the bottom of `index.html`. In each entry, `start` lists the commas shown at the start and `ok` lists every acceptable answer. A number means "a comma after that word", counting from 1.
